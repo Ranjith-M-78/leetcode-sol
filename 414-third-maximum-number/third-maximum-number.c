@@ -1,10 +1,10 @@
 int thirdMax(int* nums, int numsSize) {
-    long long first=LLONG_MIN;
-    long  long second=LLONG_MIN;
-    long  long third=LLONG_MIN;
+    long first=LLONG_MIN;
+    long second=LLONG_MIN;
+    long third=LLONG_MIN;
 
     for(int i=0;i<numsSize;i++){
-        long long x=nums[i];
+        long x=nums[i];
         if(x==first || x== second || x== third){
             continue;
         }
