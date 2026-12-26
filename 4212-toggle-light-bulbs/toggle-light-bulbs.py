@@ -1,11 +1,9 @@
 class Solution(object):
     def toggleLightBulbs(self, bulbs):
-        """
-        :type bulbs: List[int]
-        :rtype: List[int]
-        """
-        arr=[]
+        on=set()
         for i in bulbs:
-            if bulbs.count(i)%2 !=0:
-                arr.append(i)
-        return sorted(list(set(arr)))
+            if i in on:
+                on.remove(i)
+                continue
+            on.add(i)
+        return sorted(on)
