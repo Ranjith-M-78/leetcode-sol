@@ -5,6 +5,6 @@ char* trafficSignal(int timer) {
     return "Orange";
     if (timer >=30 && timer <=90)
     return "Red";
-    else
+    
     return "Invalid";
 }
